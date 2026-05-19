@@ -1,0 +1,189 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Modelado de Bases de Datos</title>
+    <style>
+        :root {
+            --bg-color: #fdfaf3;
+            --text-dark: #1a1a1a;
+            --accent-blue: #2c5d87;
+        }
+
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            background-color: var(--bg-color);
+            color: var(--text-dark);
+            margin: 0;
+            padding: 20px;
+            line-height: 1.4;
+        }
+
+        .container {
+            max-width: 1100px;
+            margin: 0 auto;
+            border: 1px solid #ddd;
+            padding: 40px;
+            background: white;
+            box-shadow: 0 4px 15px rgba(0,0,0,0.05);
+        }
+
+        h1 {
+            text-align: center;
+            font-size: 28px;
+            margin-bottom: 50px;
+            font-weight: 800;
+        }
+
+        .infographic-grid {
+            display: grid;
+            grid-template-columns: 1fr 1fr 1fr;
+            gap: 40px;
+        }
+
+        .section-title {
+            font-weight: bold;
+            text-transform: uppercase;
+            font-size: 14px;
+            text-align: center;
+            margin-bottom: 20px;
+            min-height: 40px;
+        }
+
+        .card {
+            text-align: center;
+            margin-bottom: 30px;
+        }
+
+        .card img-placeholder {
+            display: block;
+            width: 80px;
+            height: 80px;
+            margin: 0 auto 15px;
+            background: #eee;
+            border-radius: 8px;
+            /* Aquí irían las imágenes del original */
+        }
+
+        h3 {
+            font-size: 16px;
+            margin: 10px 0;
+            color: var(--text-dark);
+        }
+
+        p {
+            font-size: 13px;
+            color: #444;
+            padding: 0 10px;
+        }
+
+        .real-world-scenarios {
+            grid-column: span 1;
+            border-left: 2px dashed #ccc;
+            padding-left: 40px;
+        }
+
+        .logic-rule {
+            background: #f0f0f0;
+            padding: 15px;
+            border-radius: 10px;
+            margin: 20px 0;
+            font-size: 12px;
+        }
+
+        .comparison-table {
+            display: flex;
+            justify-content: space-around;
+            font-size: 12px;
+            margin-top: 20px;
+        }
+
+        .tool-col {
+            flex: 1;
+        }
+
+        @media (max-width: 768px) {
+            .infographic-grid {
+                grid-template-columns: 1fr;
+            }
+            .real-world-scenarios {
+                border-left: none;
+                padding-left: 0;
+                border-top: 2px dashed #ccc;
+                padding-top: 40px;
+            }
+        }
+    </style>
+</head>
+<body>
+
+<div class="container">
+    <h1>Modelado de Bases de Datos: De la Estrategia al Diseño Físico</h1>
+
+    <div class="infographic-grid">
+        
+        <div>
+            <div class="section-title">Fases de la Arquitectura de Datos</div>
+            
+            <div class="card">
+                <div style="font-size: 40px;">🔍</div>
+                <h3>Diseño del Modelo Conceptual</h3>
+                <p>Identificación de entidades y relaciones gráficas para representar la lógica del negocio.</p>
+            </div>
+
+            <div class="card">
+                <div style="font-size: 40px;">📊</div>
+                <h3>Implementación del Modelo Físico</h3>
+                <p>Definición de tablas, claves primarias y foráneas para sistemas SQL Server y PostgreSQL.</p>
+            </div>
+        </div>
+
+        <div style="display: flex; flex-direction: column; justify-content: center;">
+            <div class="card">
+                <div style="font-size: 50px;">🛡️</div>
+                <h3>Integridad de la Información</h3>
+                <p>Estructuración técnica que asegura el control eficiente de inventarios, proveedores y ventas.</p>
+            </div>
+        </div>
+
+        <div class="real-world-scenarios">
+            <div class="section-title">Aplicación en Escenarios Reales</div>
+            
+            <div class="card">
+                <div style="font-size: 30px;">🏠</div>
+                <h3>Sistema de Inventarios "ABC"</h3>
+                <p>Gestión de entradas y salidas mediante órdenes de compra.</p>
+            </div>
+
+            <div class="logic-rule">
+                <strong>Regla Lógica de Cantidades:</strong><br>
+                Cantidad > 0: Entrada | Cantidad < 0: Venta
+            </div>
+
+            <div class="card">
+                <div style="font-size: 30px;">🛒</div>
+                <h3>Plataforma de E-Commerce</h3>
+                <p>Base de datos para catálogos, pedidos y reseñas.</p>
+            </div>
+
+            <div class="section-title" style="margin-top:20px;">Comparativa Técnica</div>
+            <div class="comparison-table">
+                <div class="tool-col">
+                    <strong>Registro "ABC"</strong><br>
+                    Lucidchart<br>
+                    SQL Server
+                </div>
+                <div class="tool-col">
+                    <strong>E-Commerce</strong><br>
+                    Lucidchart<br>
+                    PostgreSQL
+                </div>
+            </div>
+        </div>
+
+    </div>
+</div>
+
+</body>
+</html>
